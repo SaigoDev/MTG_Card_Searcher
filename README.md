@@ -25,4 +25,4 @@ The script retrieves card data based on user input and displays relevant informa
 2. Run the script from the terminal:
 
 ```bash
-python mtg_card_searcher.py
+python MTG_upgraded.py
